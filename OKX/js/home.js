@@ -182,7 +182,7 @@ privacy.addEventListener('click', () => {
     hidden = !hidden;
 
     document.querySelector('#balance').textContent =
-        hidden ? '••••' : '5,99';
+        hidden ? '••••' : '697,14';
 
     privacy.setAttribute(
         'aria-label',
