@@ -46,12 +46,12 @@ function renderIcons() {
 // ==============================
 
 const coins = [
-    // Bitcoin
+   // Bitcoin
     {
         name: 'BTC',
         img: '../img/btc.png',
         volume: '$171,43 Tr',
-        price: '42.751,34',
+        price: '46.091,24',
         usd: '$59.182,26',
         change: '-0,24%'
     },
@@ -61,7 +61,7 @@ const coins = [
         name: 'ETH',
         img: '../img/eth.png',
         volume: '$318,26 Tr',
-        price: '1.377,59',
+        price: '1.443,94',
         usd: '$1.640,33',
         change: '-0,35%'
     },
@@ -71,7 +71,7 @@ const coins = [
         name: 'OKX',
         img: '../img/okx.png',
         volume: '$3,12 Tr',
-        price: '85,91',
+        price: '82,41',
         usd: '$82,3391',
         change: '-0,43%'
     },
@@ -81,7 +81,7 @@ const coins = [
         name: 'SOL',
         img: '../img/sol.png',
         volume: '$21,98 Tr',
-        price: '57,17',
+        price: '70,37',
         usd: '$70,3095',
         change: '-0,23%'
     },
